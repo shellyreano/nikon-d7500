@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikon D7500 Showcase</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0a0a;
+      color: #f8f9fa;
+      overflow-x: hidden;
+      margin: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.85), rgba(0, 0, 0, 0.9)),
+                  url('assets/images/bg.jpg') center/cover no-repeat;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 1.8rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(255, 193, 7, 0.2)),
+                  url('assets/images/bg.jpg') center/cover no-repeat;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+      color: #fff;
+      padding-top: 80px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 700;
+      text-shadow: 0 0 25px rgba(255, 193, 7, 0.8);
+      margin-top: 40px;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+      color: #f2f2f2;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* About Section */
+    .about {
+      padding: 80px 0;
+      background-color: #111;
+    }
+
+    .about h2 {
+      text-align: center;
+      color: #ffc107;
+      margin-bottom: 30px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .about p {
+      color: #ccc;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    /* Price Section */
+    .price {
+      background: linear-gradient(135deg, #000, #1f1f1f);
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .price h2 {
+      color: #ffc107;
+      font-weight: 700;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+
+    .price .card {
+      background-color: #121212;
+      border: 1px solid #333;
+      color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(255, 193, 7, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .price .card:hover {
+      transform: scale(1.05);
+    }
+
+    .price .card-title {
+      color: #ffc107;
+      font-weight: 600;
+    }
+
+    /* Gallery */
+    .gallery {
+      padding: 80px 0;
+      background-color: #1a1a1a;
+    }
+
+    .gallery h2 {
+      color: #ffc107;
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: all 0.4s ease;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(255, 193, 7, 0.6);
+    }
+
+    /* Specs Section */
+    .specs {
+      padding: 80px 0;
+      background: linear-gradient(135deg, #000, #2a2a2a);
+    }
+
+    .specs h2 {
+      color: #ffc107;
+      text-align: center;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+    }
+
+    .list-group-item {
+      background-color: transparent;
+      color: #fff;
+      border: none;
+      font-size: 1.1rem;
+      border-bottom: 1px solid #333;
+    }
+
+    .list-group-item strong {
+      color: #ffc107;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #000;
+      color: #f8f9fa;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 0.95rem;
+      border-top: 2px solid #ffc107;
+    }
+
+    .btn-warning {
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(255, 193, 7, 0.6);
+}
+  .btn-warning:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 193, 7, 1);
+}
+
+
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero h1 { font-size: 3rem; margin-top: 30px; }
+      .hero p { font-size: 1.1rem; }
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; margin-top: 20px; }
+      .hero p { font-size: 1rem; }
+    }
+
+    @media (max-width: 576px) {
+      .hero { padding-top: 60px; min-height: 70vh; }
+      .hero h1 { font-size: 2rem; margin-top: 10px; }
+      .hero p { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark py-3">
+    <div class="container d-flex justify-content-center">
+      <a class="navbar-brand" href="#">Nikon D7500 Showcase</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <h1>Nikon D7500</h1>
+    <p>Capture the world in breathtaking clarity and unmatched precision</p>
+    <a href="specifications.html" class="btn btn-warning mt-3">View Specifications</a>
+  </div>
+</section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="container">
+      <h2>About Nikon D7500</h2>
+      <p>
+        The Nikon D7500 blends performance and portability, giving photographers the tools to capture stunning detail in any environment.
+        Its 20.9MP DX-format sensor and EXPEED 5 processor deliver breathtaking clarity, speed, and dynamic range.
+      </p>
+    </div>
+  </section>
+
+  <!-- Price Section -->
+  <section class="price">
+    <div class="container">
+      <h2>Latest Price in the Philippines (2025)</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-5">
+          <div class="card p-4">
+            <h4 class="card-title">Body Only</h4>
+            <p class="card-text fs-3 fw-bold text-warning">₱72,900</p>
+            <p>Perfect for photographers who already own compatible Nikon lenses.</p>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card p-4">
+            <h4 class="card-title">Kit (with 18-140mm VR Lens)</h4>
+            <p class="card-text fs-3 fw-bold text-warning">₱141,000</p>
+            <p>Ideal for beginners or professionals seeking a complete setup.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo1.jpg" alt="Front View"></div>
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo2.jpg" alt="Back View"></div>
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo3.jpg" alt="Lens Close-Up"></div>
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo4.jpg" alt="Top Angle"></div>
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo5.jpg" alt="Side View"></div>
+        <div class="col-sm-6 col-md-4"><img src="assets/images/photo6.jpg" alt="Sample Shot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="specs">
+    <div class="container">
+      <h2>Key Specifications</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <ul class="list-group list-group-flush border rounded shadow-lg">
+            <li class="list-group-item"><strong>Sensor:</strong> 20.9MP DX-Format CMOS</li>
+            <li class="list-group-item"><strong>Processor:</strong> EXPEED 5 Image Processor</li>
+            <li class="list-group-item"><strong>ISO Range:</strong> 100–51,200 (expandable to 1,640,000)</li>
+            <li class="list-group-item"><strong>AF System:</strong> 51-point autofocus</li>
+            <li class="list-group-item"><strong>Video:</strong> 4K UHD at 30p</li>
+            <li class="list-group-item"><strong>Display:</strong> 3.2-inch tilting touchscreen</li>
+            <li class="list-group-item"><strong>Connectivity:</strong> Wi-Fi, Bluetooth</li>
+            <li class="list-group-item"><strong>Battery Life:</strong> Approx. 950 shots</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nikon D7500 Showcase | Designed by Shelly</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
